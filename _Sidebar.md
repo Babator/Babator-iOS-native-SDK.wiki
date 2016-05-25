@@ -7,3 +7,4 @@
 * [[How To Use]]
 * [[FAQ : General]]
 * [[FAQ : Operational]]
+* [[Disable-Suggestions-Bottom-View]]
