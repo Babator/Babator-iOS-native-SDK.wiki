@@ -7,7 +7,7 @@ Getting Started
 
 ##SDK Installation By Attaching Framework and Bundle file to your current project
 
-### Please make sure that download url's are pointing to relevan sdk versin.
+### Please make sure that download url's are pointing to relevant sdk version.
 1. Download [BabatorBundle.bundle](https://github.com/Babator/Babator-iOS-native-SDK/blob/master/v0.1.0/BabatorBundle.bundle.zip)
 2. Download [BabatorUI.framework](https://github.com/Babator/Babator-iOS-native-SDK/blob/master/v0.1.0/BabatorUI.framework.zip)
 3. Drag the above files in to your project 
