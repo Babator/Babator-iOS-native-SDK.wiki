@@ -12,6 +12,7 @@ Getting Started
 1. Drag in the static library project. If you have the static library project open in Xcode, close it now.
 
 [[/Framework + Bundle/v0.1.0/BabatorBundle.bundle.zip]]
+[a link](https://github.com/user/Babator-iOS-native-SDK/blob/master/Framework + Bundle/v0.1.0/BabatorBundle.bundle.zip)
 
 2. Select the main project in the project navigator (the project I'm adding the static library to) and in the editor, under the header TARGETS in the left-hand column, select my main project's target and navigate to the Build Phases tab.
 3. Click the "+" for Target Dependencies and add the library icon target dependency from the added static library project.
