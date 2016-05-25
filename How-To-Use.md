@@ -18,7 +18,6 @@ Using Babator SDK
 ###Create BabatorViewController instance:
 ```
 _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
-_babtorViewController.suggestionsSize = 10;
 [_babtorViewController addPlayer:self.mpPlayer.moviePlayer];
 [_babtorViewController playerParentView:self.mpPlayer.moviePlayer.view];
  _babtorViewController.delegate = self;
