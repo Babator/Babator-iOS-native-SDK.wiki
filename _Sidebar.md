@@ -5,6 +5,6 @@
 **Getting Started**
 * [[Getting Started]]
 * [[How To Use]]
+* [[Disable-Suggestions-Bottom-View]]
 * [[FAQ : General]]
 * [[FAQ : Operational]]
-* [[Disable-Suggestions-Bottom-View]]
