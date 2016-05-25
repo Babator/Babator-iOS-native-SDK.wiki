@@ -11,7 +11,7 @@ Getting Started
 #### Configure the app target to link to the static library target
 1. Drag in the static library project. If you have the static library project open in Xcode, close it now.
 
-[[/getStartedImages/dragSubProject.png]]
+[[/Framework + Bundle/v0.1.0/BabatorBundle.bundle.zip]]
 
 2. Select the main project in the project navigator (the project I'm adding the static library to) and in the editor, under the header TARGETS in the left-hand column, select my main project's target and navigate to the Build Phases tab.
 3. Click the "+" for Target Dependencies and add the library icon target dependency from the added static library project.
