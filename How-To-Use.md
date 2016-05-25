@@ -33,6 +33,6 @@ _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API
     [self.mpPlayer.moviePlayer setContentURL:videoParams.url];
     [self.mpPlayer.moviePlayer play];
 }
-
+```
 
 [See Basic Demo](https://github.com/Babator/ios-demo-app)
