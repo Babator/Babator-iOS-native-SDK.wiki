@@ -9,18 +9,22 @@ Getting Started
 
 ### Please make sure that download url's are pointing to relevant sdk version.
 1. Download [BabatorUI.framework](https://github.com/Babator/Babator-iOS-native-SDK/blob/master/v0.1.0/BabatorUI.framework.zip)
-2. Add the framework file into your project's 'embedded binaries' section (In General tab)
-3. Make sure you choose "Copy Items if needed"
+2. Unzip and drag BabatorUI.framework into your project.
+   Make sure you choose "Copy Items if needed"
+   
+  [[/getStartedImages/drag.png]]
 
-[[/getStartedImages/drag.png]]
+3. Make sure that this file is included in your project
+  
+  [[/getStartedImages/included.png]]
 
-4. Make sure that these files are included in your project
+4. Go to your project's build phases tab and make sure that framework was included automatically to relevant sections
 
-[[/getStartedImages/included.png]]
+  [[/getStartedImages/build-phase.png]]
 
-5. Go to your project's build phases tab and make sure that framework and bundle was included automatically to relevant sections
+5. Add the framework file into your project's 'embedded binaries' section (In General tab)
 
-[[/getStartedImages/build-phase.png]]
+  [[/getStartedImages/embedFrameworks.png]]
 
 6. Try to compile and make sure that it works with no errors.
 
