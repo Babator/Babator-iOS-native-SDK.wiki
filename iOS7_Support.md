@@ -16,7 +16,7 @@ and
 
 [[/getStartedImages/iOS7_Support/iOS7VerifyFiles.png]]
 
-3. Make sure you choose "Copy Items if needed"4
+3. Make sure you choose "Copy Items if needed"
 
 [[/getStartedImages/iOS7_Support/iOS7Copy_items_if_needed.png]]
 
