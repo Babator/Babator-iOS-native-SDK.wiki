@@ -16,15 +16,15 @@ and
 
 [[/getStartedImages/iOS7_Support/iOS7VerifyFiles.png]]
 
-3. Make sure you choose "Copy Items if needed"
+Make sure you choose "Copy Items if needed"
 
 [[/getStartedImages/iOS7_Support/iOS7Copy_items_if_needed.png]]
 
-4. Go to your project's build phases tab and make sure that framework was included automatically to relevant sections
+Go to your project's build phases tab and make sure that framework was included automatically to relevant sections
 
 [[/getStartedImages/iOS7_Support/Verify.png]]
 
-5. Try to compile and make sure that it works with no errors.
+Try to compile and make sure that it works with no errors.
 
 #### Attaching other linker flags
 Because we are using Objective-C, we have to add a couple of linker flags to the main project app’s target to ensure that ObjC static libraries like ours are linked correctly. In the main project target’s Build Settings find the Other Linker Flags line, and add -ObjC
