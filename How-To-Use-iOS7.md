@@ -4,7 +4,7 @@
 Using Babator SDK
 =====
 
-###To Import Babator & BabatorUI to main project
+###To Import Babator & BabatorUI_Lib to main project
 
 ```
 #import <BabatorUI_Lib/BabatorUI.h>
