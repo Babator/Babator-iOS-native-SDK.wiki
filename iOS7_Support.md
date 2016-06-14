@@ -10,6 +10,7 @@ Getting Started with supporting iOS 7 and above
 ### Please make sure that download url's are pointing to relevant sdk version.
 1. Download and unzip the following files:
 [BabatorUI_Lib.framework](https://github.com/Babator/Babator-iOS-native-SDK/blob/master/v0.1.0/iOS7_Support/BabatorUI_Lib.framework.zip)
+and
 [BabatorUIResources.bundle](https://github.com/Babator/Babator-iOS-native-SDK/blob/master/v0.1.0/iOS7_Support/BabatorUIResources.bundle.zip)
 2. Drag & Drop both files to your project (Navigator area)
 
