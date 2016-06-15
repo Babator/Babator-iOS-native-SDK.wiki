@@ -19,7 +19,6 @@ Using Babator SDK
 ```
 _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
 [_babtorViewController addPlayer:self.mpPlayer.moviePlayer];
-[_babtorViewController playerParentView:self.mpPlayer.moviePlayer.view];
  _babtorViewController.delegate = self;
 [_babtorViewController loadBabatorRecommendationsInto:self];
 ```
