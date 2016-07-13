@@ -18,19 +18,27 @@ Using Babator SDK
 ###Create BabatorViewController instance:
 ```
 _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
-[_babtorViewController addPlayer:self.mpPlayer.moviePlayer];
- _babtorViewController.delegate = self;
+[_babtorViewController setPlayer:self.mpPlayer.moviePlayer pageId:@"someid"];
+_babtorViewController.delegate = self;
 [_babtorViewController loadBabatorRecommendationsInto:self];
 ```
 
 ### Listen to Delegate Methods
 
 ```
+- (void)replaceVideoAndPlay:(NSURL *)url {
+    dispatch_async(dispatch_get_main_queue(), ^{
+        [self.mpPlayer.moviePlayer stop];
+        if (url) {
+            NSLog(@"video-url: %@", url);
+            [self.mpPlayer.moviePlayer setContentURL:url];
+        }
+        [self.mpPlayer.moviePlayer play];
+    });
+}
+
 #pragma mark BabatorViewControllerDelegate
 - (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
-    [self.mpPlayer.moviePlayer stop];
-    [self.mpPlayer.moviePlayer setContentURL:videoParams.url];
-    [self.mpPlayer.moviePlayer play];
+    [self replaceVideoAndPlay:videoParams.url];
 }
 ```
-
