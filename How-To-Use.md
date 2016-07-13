@@ -18,9 +18,10 @@ Using Babator SDK
 ###Create BabatorViewController instance:
 ```
 _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
-[_babtorViewController addPlayer:self.mpPlayer.moviePlayer];
- _babtorViewController.delegate = self;
+[_babtorViewController setPlayer:self.mpPlayer.moviePlayer pageId:@"someid"];
+_babtorViewController.delegate = self;
 [_babtorViewController loadBabatorRecommendationsInto:self];
+
 ```
 
 ### Listen to Delegate Methods
