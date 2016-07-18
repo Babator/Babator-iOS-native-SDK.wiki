@@ -31,4 +31,4 @@ Because we are using Objective-C, we have to add a couple of linker flags to the
 
 [[/getStartedImages/otherLinkerFlags.png]]
 
-[Next Step](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How To Use (iOS7_Support))
+[Next Step](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-iOS7-Support)
