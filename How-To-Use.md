@@ -52,7 +52,7 @@ _babtorViewController.delegate = self;
 }
 ```
 
-###removeBabatorRecommendations:
+###Handle screen rotation:
 ```
 - (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator {
     [coordinator animateAlongsideTransition:^(id<UIViewControllerTransitionCoordinatorContext>  _Nonnull context) {
