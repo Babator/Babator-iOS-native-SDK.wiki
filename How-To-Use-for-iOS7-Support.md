@@ -83,19 +83,4 @@ _babtorViewController.delegate = self;
     [self replaceVideoAndPlay:videoParams.url];
 }
 
-- (void)playNextSuggetion:(id<BBVideoParams>)videoParams {
-    [self replaceVideoAndPlay:videoParams.url];
-}
-
-- (void)replaceVideoAndPlay:(NSURL *)url {
-    dispatch_async(dispatch_get_main_queue(), ^{
-        [self.mpPlayer.moviePlayer stop];
-        if (url) {
-            NSLog(@"video-url: %@", url);
-            [self.mpPlayer.moviePlayer setContentURL:url];
-        }
-        [self.mpPlayer.moviePlayer play];
-    });
-}
-
 ```
