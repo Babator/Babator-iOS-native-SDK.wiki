@@ -69,6 +69,7 @@ _babtorViewController.delegate = self;
 
 ```
 - (void)replaceVideoAndPlay:(NSURL *)url {
+// Perform UI Changes on main thread using dispatch_async
     dispatch_async(dispatch_get_main_queue(), ^{
         [self.mpPlayer.moviePlayer stop];
         if (url) {
