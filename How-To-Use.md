@@ -36,7 +36,9 @@ _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"d035223d
 _babtorViewController.suggestionsSize = 10;
 [_babtorViewController setPlayer:self.mpPlayer pageId:@"someId"];
 _babtorViewController.delegate = self;
-
+```
+###viewWillDisappear:
+```
 - (void)viewWillDisappear:(BOOL)animated {
     [super viewWillDisappear:animated];
     if (_mpPlayer.moviePlayer.fullscreen) {
@@ -48,13 +50,19 @@ _babtorViewController.delegate = self;
     [_mpPlayer.moviePlayer stop];
     [_mpPlayer removeFromParentViewController];
 }
+```
 
-[_babtorViewController removeBabatorRecommendations];
-_babtorViewController = nil;
-[_mpPlayer.moviePlayer stop];
-[_mpPlayer removeFromParentViewController];
+###removeBabatorRecommendations:
+```
+- (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator {
+    [coordinator animateAlongsideTransition:^(id<UIViewControllerTransitionCoordinatorContext>  _Nonnull context) {
+        if (size.width < size.height) {
+            _mpPlayer.view.frame = _playerRect;
+        } else {
+            _mpPlayer.view.frame = (CGRect){CGPointZero, size};
+        }
+    } completion:nil];
 }
-
 ```
 
 ### Listen to Delegate Methods
