@@ -34,10 +34,13 @@ _playerRect = CGRectMake(0, 0, screen.width, screen.height);
 [self.view addSubview:_mpPlayer.view];
 _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"d035223d-8bba-40d2-bb13-5a22298250c6"];
 _babtorViewController.suggestionsSize = 10;
+
+//If player is passed to the framework, you need to remove the observer.
+//If view controller is passed, the framework will remove the observer.
 [[NSNotificationCenter defaultCenter] removeObserver:self.mpPlayer
                                                     name:MPMoviePlayerPlaybackDidFinishNotification
                                                   object:nil];
-//Note: For better results, pageId should be unique per View (For example, it can be a category name)
+//For better results, pageId should be unique per View (For example, it can be a category name)
 [_babtorViewController setPlayer:self.mpPlayer pageId:@"UIVIEW_NAME_OR_CATEGORY_NAME"];
 _babtorViewController.delegate = self;
 ```
