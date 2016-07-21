@@ -37,7 +37,8 @@ _babtorViewController.suggestionsSize = 10;
 [[NSNotificationCenter defaultCenter] removeObserver:self.mpPlayer
                                                     name:MPMoviePlayerPlaybackDidFinishNotification
                                                   object:nil];
-//Note: For better results, pageId should be unique per View (For example, if can be a category name) [_babtorViewController setPlayer:self.mpPlayer pageId:@"UIVIEW_NAME_OR_CATEGORY_NAME"];
+//Note: For better results, pageId should be unique per View (For example, if can be a category name)
+ [_babtorViewController setPlayer:self.mpPlayer pageId:@"UIVIEW_NAME_OR_CATEGORY_NAME"];
 _babtorViewController.delegate = self;
 ```
 ###viewWillDisappear:
