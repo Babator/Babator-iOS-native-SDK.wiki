@@ -23,7 +23,7 @@ Using Babator SDK
 ```
 ###Create BabatorViewController instance (For MPMoviePlayerViewController):
 ```
-_mpPlayer = [[MPMoviePlayerViewController alloc] initWithContentURL:[NSURL URLWithString:@"http:\/\/mediadownload.calcalist.co.il\/Calcalist_TV\/2015\/sony_xperia_z5.mp4?source=babator"]];
+_mpPlayer = [[MPMoviePlayerViewController alloc] initWithContentURL:[NSURL URLWithString:@"http://download.itcuties.com/teaser/itcuties-teaser-480.mp4?source=babator"]];
 _mpPlayer.moviePlayer.shouldAutoplay = YES;
 [_mpPlayer.moviePlayer setControlStyle:MPMovieControlStyleFullscreen];
 
@@ -32,7 +32,7 @@ _mpPlayer.moviePlayer.shouldAutoplay = YES;
 CGSize screen = self.view.frame.size;
 _playerRect = CGRectMake(0, 0, screen.width, screen.height);
 [self.view addSubview:_mpPlayer.view];
-_babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"d035223d-8bba-40d2-bb13-5a22298250c6"];
+_babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
 _babtorViewController.suggestionsSize = 10;
 
 //If player is passed to the framework, you need to remove the observer.
@@ -75,20 +75,11 @@ _babtorViewController.delegate = self;
 ### Listen to Delegate Methods
 
 ```
-- (void)replaceVideoAndPlay:(NSURL *)url {
-// Perform UI Changes on main thread using dispatch_async
-    dispatch_async(dispatch_get_main_queue(), ^{
-        [self.mpPlayer.moviePlayer stop];
-        if (url) {
-            NSLog(@"video-url: %@", url);
-            [self.mpPlayer.moviePlayer setContentURL:url];
-        }
-        [self.mpPlayer.moviePlayer play];
-    });
-}
 
-- (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
-    [self replaceVideoAndPlay:videoParams.url];
+- (void)didSelectDone:(BabatorViewController *)contoller {
+    [self.mpPlayer dismissViewControllerAnimated:YES completion:^{
+        [self.navigationController popViewControllerAnimated:YES];
+    }];
 }
 
 ```
