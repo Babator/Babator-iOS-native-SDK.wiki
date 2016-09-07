@@ -21,7 +21,7 @@ Using Babator SDK
 ```
 @property (nonatomic, strong) BabatorViewController *babtorViewController;
 ```
-###Create BabatorViewController instance:
+###Create BabatorViewController instance (For MPMoviePlayerViewController):
 ```
 _mpPlayer = [[MPMoviePlayerViewController alloc] initWithContentURL:[NSURL URLWithString:@"http:\/\/mediadownload.calcalist.co.il\/Calcalist_TV\/2015\/sony_xperia_z5.mp4?source=babator"]];
 _mpPlayer.moviePlayer.shouldAutoplay = YES;
