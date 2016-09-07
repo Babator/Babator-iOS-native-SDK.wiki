@@ -42,6 +42,8 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
                                                   object:nil];
     _babtorViewController.delegate = self;
 
+```
+
 ###viewWillDisappear:
 
 
