@@ -61,13 +61,6 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
 
 ```
 - (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator {
-    [coordinator animateAlongsideTransition:^(id<UIViewControllerTransitionCoordinatorContext>  _Nonnull context) {
-        if (size.width < size.height) {
-            _mpPlayer.view.frame = _playerRect;
-        } else {
-            _mpPlayer.view.frame = (CGRect){CGPointZero, size};
-        }
-    } completion:nil];
 }
 ```
 
