@@ -43,6 +43,8 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
     _babtorViewController.delegate = self;
 
 ###viewWillDisappear:
+
+
 ```
 - (void)viewWillDisappear:(BOOL)animated {
     [super viewWillDisappear:animated];
@@ -54,6 +56,7 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
 ```
 
 ###Handle screen rotation:
+
 ```
 - (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator {
     [coordinator animateAlongsideTransition:^(id<UIViewControllerTransitionCoordinatorContext>  _Nonnull context) {
