@@ -32,7 +32,7 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
     CGSize screen = self.view.frame.size;
     _playerRect = CGRectMake(0, 0, screen.width, screen.height);
 
-    _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"d035223d-8bba-40d2-bb13-5a22298250c6"];
+    _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
     _babtorViewController.suggestionsSize = 10;
 
     //For better results, pageId should be unique per View (For example, it can be a category name)
