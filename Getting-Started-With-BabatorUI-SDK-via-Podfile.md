@@ -24,9 +24,11 @@ You just created the pod file and opened it using Xcode! Ready to add some conte
 
 Copy and paste the following lines into the Xcode window:  
     
- ````   
+ ```` 
+// Tag supposed to be the one you want to point to
+// Our recommandation is to take the **latest**
 target "BabatorDemoApp" do
-    pod 'BabatorUI'
+    pod 'BabatorUI', :git => 'https://github.com/Babator/Babator-iOS-native-SDK.git', :tag => 'v0.2.1'
 end
 
 ````
