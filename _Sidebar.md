@@ -3,6 +3,7 @@
 * [[Why Babator?]]
 
 **Getting Started**
+* [[Getting Started With BabatorUI SDK via Podfile]]
 * [[Getting Started]]
 * [[How To Use With AVPlayerViewController]]
 * [[How To Use With MPMoviePlayerViewController]]
