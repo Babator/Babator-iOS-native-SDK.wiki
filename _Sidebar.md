@@ -4,7 +4,7 @@
 
 **Getting Started**
 * [[Getting Started With BabatorUI SDK via Podfile]]
-* [[Getting Started]]
+* [[Getting Started With Attaching a Framework file]]
 * [[How To Use With AVPlayerViewController]]
 * [[How To Use With MPMoviePlayerViewController]]
 * [Basic Demo](https://github.com/Babator/ios-demo-app)
