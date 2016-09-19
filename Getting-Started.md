@@ -16,8 +16,7 @@ In order to use this SDK, you need to obtain an API key from Babator.
 * Device orientation support
 * AVPlayerViewController support
 * MPMoviePlayerViewController support
-* Layout dismiss:
-  * Layout swipe left/write
+* Dismiss layout using swipe left/write
 
 
 [Next Step: Babator SDK via Podfile](https://github.com/Babator/Babator-iOS-native-SDK/wiki/Babator-SDK-via-Podfile)<br />
