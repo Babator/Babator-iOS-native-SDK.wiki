@@ -48,3 +48,8 @@ From now on, be sure to always open the generated Xcode workspace (`.xcworkspace
 ## Step 4: Dive In!
 
 At this point, everything's in place for you to start using BabatorUI SDK. Just `#import` the headers for the classes you need and get to it!
+
+
+[How to use with AVPlayerViewController](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-With-AVPlayerViewController)
+
+[How to use with MPMoviePlayerViewController](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-With-MPMoviePlayerViewController)
