@@ -20,5 +20,5 @@ In order to use this SDK, you need to obtain an API key from Babator.
   * Layout swipe left/write
 
 
-[Next Step: Babator SDK via Podfile](https://github.com/Babator/Babator-iOS-native-SDK/wiki/Babator-SDK-via-Podfile)
+[Next Step: Babator SDK via Podfile](https://github.com/Babator/Babator-iOS-native-SDK/wiki/Babator-SDK-via-Podfile)<br />
 [Next Step: Babator SDK via Attaching a Framework file](https://github.com/Babator/Babator-iOS-native-SDK/wiki/Babator-SDK-via-Attaching-a-Framework-file)
