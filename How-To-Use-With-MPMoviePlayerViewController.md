@@ -76,6 +76,21 @@ _babtorViewController.delegate = self;
 
 ```
 
+- (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
+    [self replaceVideoAndPlay:videoParams.url];
+}
+
+- (void)replaceVideoAndPlay:(NSURL *)url {
+    dispatch_async(dispatch_get_main_queue(), ^{
+        [self.mpPlayer.moviePlayer stop];
+        if (url) {
+            NSLog(@"video-url: %@", url);
+            [self.mpPlayer.moviePlayer setContentURL:url];
+        }
+        [self.mpPlayer.moviePlayer play];
+    });
+}
+
 - (void)didSelectDone:(BabatorViewController *)contoller {
     [self.mpPlayer dismissViewControllerAnimated:YES completion:^{
         [self.navigationController popViewControllerAnimated:YES];
