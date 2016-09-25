@@ -52,4 +52,3 @@ At this point, everything's in place for you to start using BabatorUI SDK. Just 
 
 [How to use with AVPlayerViewController](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-With-AVPlayerViewController)
 
-[How to use with MPMoviePlayerViewController](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-With-MPMoviePlayerViewController)

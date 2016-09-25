@@ -31,4 +31,3 @@ Because we are using Objective-C, we have to add a couple of linker flags to the
 
 [How to use with AVPlayerViewController](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-With-AVPlayerViewController)
 
-[How to use with MPMoviePlayerViewController](https://github.com/Babator/Babator-iOS-native-SDK/wiki/How-To-Use-With-MPMoviePlayerViewController)
