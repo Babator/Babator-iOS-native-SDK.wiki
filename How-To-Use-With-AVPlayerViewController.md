@@ -13,7 +13,7 @@ Using Babator SDK
 ###interface
 
 ```
-@interface AVViewController () <BabatorViewControllerDelegate>
+@interface AVViewController ()<BabatorViewControllerDelegate>
 ```
 
 ### Add property declaration
@@ -23,24 +23,28 @@ Using Babator SDK
 ```
 ###Create BabatorViewController instance (For AVPlayerViewController):
 ```
-NSURL *mediaUrl = [NSURL URLWithString:@"http://download.itcuties.com/teaser/itcuties-teaser-480.mp4?source=babator"];
-AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
+    NSURL *mediaUrl = [NSURL URLWithString:@"http://download.itcuties.com/teaser/itcuties-teaser-480.mp4"];
+    AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
     _avPlayer = [AVPlayerViewController new];
     _avPlayer.player = player;
     [self presentViewController:_avPlayer animated:NO completion:nil];
     [_avPlayer.player play];
     CGSize screen = self.view.frame.size;
     _playerRect = CGRectMake(0, 0, screen.width, screen.height);
-
     _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
     _babtorViewController.suggestionsSize = 10;
 
     //For better results, pageId should be unique per View (For example, it can be a category name)
     [_babtorViewController setPlayer:self.avPlayer pageId:@"UIVIEW_NAME_OR_CATEGORY_NAME"];
+
+
+
     [[NSNotificationCenter defaultCenter] removeObserver:self.avPlayer.player
                                                     name:AVPlayerItemDidPlayToEndTimeNotification
                                                   object:nil];
+
     _babtorViewController.delegate = self;
+
 
 ```
 
@@ -54,6 +58,19 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
     _babtorViewController = nil;
     [_avPlayer.player pause];
     [_avPlayer removeFromParentViewController];
+}
+```
+
+```
+- (void)dealloc {
+    _avPlayer = nil;
+    NSLog(@"dealloc");
+}
+```
+
+```
+- (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
+
 }
 ```
 
@@ -73,7 +90,12 @@ AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
     });
 }
 
+```
 
+```
+- (void)playNextSuggetion:(id<BBVideoParams>)videoParams {
+
+}
 ```
 
 [See Basic Demo](https://github.com/Babator/ios-demo-app)
