@@ -61,16 +61,11 @@ Using Babator SDK
 }
 ```
 
+###dealloc:
 ```
 - (void)dealloc {
     _avPlayer = nil;
     NSLog(@"dealloc");
-}
-```
-
-```
-- (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
-
 }
 ```
 
@@ -91,6 +86,13 @@ Using Babator SDK
 }
 
 ```
+
+```
+- (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
+
+}
+```
+
 
 ```
 - (void)playNextSuggetion:(id<BBVideoParams>)videoParams {
