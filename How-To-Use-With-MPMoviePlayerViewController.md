@@ -4,6 +4,7 @@
 Using Babator SDK
 =====
 
+###Note: The MPMoviePlayerViewController class is formally deprecated in iOS 9 
 ###To Import Babator & BabatorUI to main project
 
 ```
