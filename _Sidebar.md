@@ -7,7 +7,7 @@
 * [[Babator SDK via Podfile]]
 * [[Babator SDK via Attaching a Framework file]]
 * [[How To Use With AVPlayerViewController]]
-<!--- [[How To Use With MPMoviePlayerViewController]]-->
+``` [[How To Use With MPMoviePlayerViewController]]
 * [Basic Demo](https://github.com/Babator/ios-demo-app)
 * [[Getting started for iOS7 Support]]
 * [[How To Use for iOS7 Support]]
