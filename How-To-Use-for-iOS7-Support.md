@@ -41,7 +41,7 @@ _babtorViewController.suggestionsSize = 10;
                                                     name:MPMoviePlayerPlaybackDidFinishNotification
                                                   object:nil];
 //For better results, pageId should be unique per View (For example, it can be the article title)
-[_babtorViewController setPlayer:self.mpPlayer pageId:@"UIVIEW_NAME_OR_CATEGORY_NAME"];
+[_babtorViewController setPlayer:self.mpPlayer pageId:@"ARTICLE_NAME"];
 _babtorViewController.delegate = self;
 ```
 ###viewWillDisappear:

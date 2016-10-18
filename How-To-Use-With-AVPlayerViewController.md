@@ -35,7 +35,7 @@ Using Babator SDK
     _babtorViewController.suggestionsSize = 10;
 
     //For better results, pageId should be unique per View (For example, it can be the article title)
-    [_babtorViewController setPlayer:self.avPlayer pageId:@"UIVIEW_NAME_OR_CATEGORY_NAME"];
+    [_babtorViewController setPlayer:self.avPlayer pageId:@"ARTICLE_NAME"];
 
 
 
