@@ -90,13 +90,13 @@ This delegate informs you that the user selected a video from the recommendation
 
 This delegate informs you that the video source is about to be changed
 ```
-- (void)controller:(BabatorViewController *)controller willChangeSource:(BBSource *)videoSource {
+- (void) controller:(BabatorViewController *)controller willChangeSource:(id<BBVideoParams>)videoSource {
 
 }
 ```
 This delegate informs you that the video source was changed
 ```
-- (void)controller:(BabatorViewController *)controller didChangeSource:(BBSource *)videoSource {
+- (void) controller:(BabatorViewController *)controller didChangeSource:(id<BBVideoParams>)videoSource {
 
 }
 ```
