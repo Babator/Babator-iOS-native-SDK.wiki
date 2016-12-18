@@ -50,11 +50,8 @@ Using Babator SDK
 
 ```
 - (void)viewWillDisappear:(BOOL)animated {
-    [super viewWillDisappear:animated];
-    [_babtorViewController removeBabatorRecommendations];
-    _babtorViewController = nil;
-    [_avPlayer.player pause];
-    [_avPlayer removeFromParentViewController];
+  [self dismissBabator:nil];
+  [super viewWillDisappear:animated];
 }
 ```
 
