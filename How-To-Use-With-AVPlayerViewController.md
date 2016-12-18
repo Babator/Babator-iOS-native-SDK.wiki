@@ -32,19 +32,16 @@ Using Babator SDK
     CGSize screen = self.view.frame.size;
     _playerRect = CGRectMake(0, 0, screen.width, screen.height);
     _babtorViewController = [[BabatorViewController alloc] initWithAPIKey:@"YOUR_API_KEY"];
-    _babtorViewController.suggestionsSize = 10;
+    _babtorViewController.suggestionsSize = 6;
 
     //For better results, pageId should be unique per View (For example, it can be the article title)
-    [_babtorViewController setPlayer:self.avPlayer pageId:@"ARTICLE_NAME"];
-
-
+    [_babtorViewController setPlayer:self.avPlayer.player pageId:@"ARTICLE_NAME"];
+    _babtorViewController.videoHolder = self.avPlayer.view;
 
     [[NSNotificationCenter defaultCenter] removeObserver:self.avPlayer.player
                                                     name:AVPlayerItemDidPlayToEndTimeNotification
                                                   object:nil];
-
     _babtorViewController.delegate = self;
-
 
 ```
 
@@ -87,12 +84,25 @@ Using Babator SDK
 
 ```
 
+This delegate informs you that the user selected a video from the recommendations
 ```
 - (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
 
 }
 ```
 
+This delegate informs you that the video source is about to be changed
+```
+- (void)controller:(BabatorViewController *)controller willChangeSource:(BBSource *)videoSource {
+
+}
+```
+This delegate informs you that the video source was changed
+```
+- (void)controller:(BabatorViewController *)controller didChangeSource:(BBSource *)videoSource {
+
+}
+```
 
 ```
 - (void)playNextSuggetion:(id<BBVideoParams>)videoParams {
