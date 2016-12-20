@@ -101,6 +101,13 @@ This delegate informs you that the video source was changed
 }
 ```
 
+This delegate informs you that there are no more video sources to recommend
+```
+-(void) noRecommendationsForBabatorController:(BabatorViewController *)controller{
+    NSLog(@"No recommendations for BabatorController");
+}
+```
+
 ```
 - (void)playNextSuggetion:(id<BBVideoParams>)videoParams {
 
