@@ -4,22 +4,13 @@
 Babator SDK playback modes
 =====
 
-###The SDK can be running in one of tow modes:
-#### Automatic mode: the SDK recommends next video/s and also playbacks a selected recommendation or auto-plays the next recommendation. 
-#### Recommendations mode: the SDK recommends next video/s but does not handle its playback. the application does that.
+###The SDK can be running in one of two modes:
+Automatic mode: the SDK recommends next video/s and also playbacks a selected recommendation or auto-plays the next recommendation. 
+Recommendations mode: the SDK recommends next video/s but does not handle its playback. the application does that.
 
 #### Automatic mode is the default mode.
 
 ### Listen to Delegate Methods in automatic mode
-
-```
-- (void)didSelectDone:(BabatorViewController *)contoller {
-    dispatch_async(dispatch_get_main_queue(), ^{
-        [self.navigationController popViewControllerAnimated:YES];
-    });
-}
-
-```
 
 This delegate informs you that the user selected a video from the recommendations
 ```
