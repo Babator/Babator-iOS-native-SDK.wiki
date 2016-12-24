@@ -7,4 +7,5 @@
 * [[Babator SDK via Podfile]]
 * [[Babator SDK via Attaching a Framework file]]
 * [[How To Use With AVPlayerViewController]]
+* [[SDK Modes]]
 * [Basic Demo](https://github.com/Babator/ios-demo-app)

@@ -81,37 +81,4 @@ Using Babator SDK
 
 ```
 
-This delegate informs you that the user selected a video from the recommendations
-```
-- (void)controller:(BabatorViewController *)controller didSelectVideo:(id<BBVideoParams>)videoParams {
-
-}
-```
-
-This delegate informs you that the video source is about to be changed
-```
-- (void) controller:(BabatorViewController *)controller willChangeSource:(id<BBVideoParams>)videoSource {
-
-}
-```
-This delegate informs you that the video source was changed
-```
-- (void) controller:(BabatorViewController *)controller didChangeSource:(id<BBVideoParams>)videoSource {
-
-}
-```
-
-This delegate informs you that there are no more video sources to recommend
-```
--(void) noRecommendationsForBabatorController:(BabatorViewController *)controller{
-    NSLog(@"No recommendations for BabatorController");
-}
-```
-
-```
-- (void)playNextSuggetion:(id<BBVideoParams>)videoParams {
-
-}
-```
-
 [See Basic Demo](https://github.com/Babator/ios-demo-app)
