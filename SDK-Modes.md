@@ -5,7 +5,7 @@ Babator SDK playback modes
 =====
 
 ###The SDK can be running in one of two modes:
-Automatic mode: the SDK recommends next video/s and also playbacks a selected recommendation or auto-plays the next recommendation. </n>
+Automatic mode: the SDK recommends next video/s and also playbacks a selected recommendation or auto-plays the next recommendation.<br />
 Recommendations mode: the SDK recommends next video/s but does not handle its playback. the application does that.
 
 #### Automatic mode is the default mode.
