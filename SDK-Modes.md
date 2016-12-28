@@ -10,7 +10,7 @@ Recommendations mode: the SDK recommends next video/s but does not handle its pl
 
 #### Automatic mode is the default mode.
 
-### Listen to Delegate Methods in automatic mode
+### Implement delegate methods in automatic mode
 
 This delegate informs you that the user selected a video from the recommendations layout
 ```
@@ -52,7 +52,7 @@ Set this mode
 _babtorViewController.contentHandler = self;
 ```
 
-### Listen to Delegate Methods in Recommendations mode
+### Implement delegate methods in Recommendations mode
 This delegate informs you about the next content you should play next when current ends
 ```
 - (void)controller:(BabatorViewController *)controller shouldLoadRecommendation:(id<BBVideoParams>)videoParams{
