@@ -6,7 +6,10 @@ Using Babator monetization module
 
 ###Overview
 Babator monetization manages your content and monetization.
-This module is available as of SDK version 0.3.0
+Once enabled, Babator monetization will handle your content & ads playback from the 2nd video and on.
+All you need to do is sit back and relax. let us do the rest for you.
+
+(Note: This module is available as of SDK version 0.3.0)
 
 ### Set 'Monetization' mode in your application
 
