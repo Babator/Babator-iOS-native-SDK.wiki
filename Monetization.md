@@ -13,7 +13,6 @@ Babator monetization manages your content and monetization.
 ```
 _babtorViewController.babator.monetization = self;
 
-}
 ```
 
 [See Basic Demo](https://github.com/Babator/ios-demo-app)
