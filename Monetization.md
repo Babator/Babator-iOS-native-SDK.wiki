@@ -6,13 +6,12 @@ Using Babator monetization module
 
 ###Overview
 Babator monetization manages your content and monetization.
-
+This module is available as of SDK version 0.3.0
 
 ### Set 'Monetization' mode in your application
 
 ```
 _babtorViewController.babator.monetization = self;
-
 ```
 
 [See Basic Demo](https://github.com/Babator/ios-demo-app)
