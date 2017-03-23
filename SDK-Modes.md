@@ -1,10 +1,8 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-<a name="using-babtor-sdk" />
-Babator SDK playback modes
-=====
+## Babator SDK playback modes
 
-###The SDK can be running in one of two modes:
+### The SDK can be running in one of two modes:
 Automatic mode: the SDK recommends next video/s and also playbacks a selected recommendation or auto-plays the next recommendation.<br />
 Recommendations mode: the SDK recommends next video/s but does not handle its playback. the application does that.
 
