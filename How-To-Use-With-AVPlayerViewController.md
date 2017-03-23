@@ -1,16 +1,14 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-<a name="using-babtor-sdk" />
-Using Babator SDK
-=====
+## Using Babator SDK
 
-###To Import Babator & BabatorUI to main project
+### To Import Babator & BabatorUI to main project
 
 ```
 #import <BabatorUI/BabatorUI.h>
 ```
 
-###interface
+### interface
 
 ```
 @interface AVViewController ()<BabatorViewControllerDelegate>
@@ -21,7 +19,7 @@ Using Babator SDK
 ```
 @property (nonatomic, strong) BabatorViewController *babtorViewController;
 ```
-###Create BabatorViewController instance (For AVPlayerViewController):
+### Create BabatorViewController instance (For AVPlayerViewController):
 ```
     NSURL *mediaUrl = [NSURL URLWithString:@"http://download.itcuties.com/teaser/itcuties-teaser-480.mp4"];
     AVPlayer *player = [AVPlayer playerWithURL:mediaUrl];
@@ -45,7 +43,7 @@ Using Babator SDK
 
 ```
 
-###viewWillDisappear:
+### viewWillDisappear:
 
 
 ```
@@ -55,7 +53,7 @@ Using Babator SDK
 }
 ```
 
-###dealloc:
+### dealloc:
 ```
 - (void)dealloc {
     _avPlayer = nil;
@@ -63,7 +61,7 @@ Using Babator SDK
 }
 ```
 
-###Handle screen rotation:
+### Handle screen rotation:
 
 ```
 - (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator {
