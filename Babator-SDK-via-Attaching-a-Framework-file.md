@@ -5,9 +5,9 @@ Getting Started
 
 **Babator SDK** can be added to any project (big or small) in a matter of minutes (maybe even seconds if you're super speedy).
 
-##SDK Installation By Attaching a Framework file to your current project
+## SDK Installation By Attaching a Framework file to your current project
 
-### Please make sure that download url's are pointing to relevant sdk version.
+#### Please make sure that download url's are pointing to relevant sdk version.
 1. Download and unzip [BabatorUI.framework](https://github.com/Babator/Babator-iOS-native-SDK/blob/master/v0.2.3/BabatorUI.framework.zip)
 2. Add the framework file into your project's 'embedded binaries' section (In General tab)
    Make sure you choose "Copy Items if needed"
