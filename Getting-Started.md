@@ -5,13 +5,13 @@ Getting Started
 
 **Babator SDK** can be added to any project (big or small) in a matter of minutes (maybe even seconds if you're super speedy).
 
-##Overview
+## Overview
 This SDK wraps Babator Cloud API. The SDK is provided as an iOS framework that can be included in your application.
 
-##Prerequisites
+## Prerequisites
 In order to use this SDK, you need to obtain an API key from Babator.
 
-##Features
+## Features
 * Fully implemented interface to Babator REST api
 * Device orientation support
 * AVPlayerViewController support
